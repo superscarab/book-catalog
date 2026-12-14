@@ -1092,3 +1092,12 @@ At C:\BookCatalog\Scan-Books.ps1:60 char:9
 2026-12-13 03:00:05  Scanning D:\appdata\Calibre ...
 2026-12-13 03:00:44  Found 13294 ebook files (13294 unique)
 2026-12-13 03:00:44  books.json and meta.json written to C:\BookCatalog
+2026-12-13 03:00:46  Committed: [main f84c236] Update book list - 2026-12-13 03:00
+ 2 files changed, 10 insertions(+), 1 deletion(-)
+2026-12-13 03:00:50  Changes committed and pushed to GitHub
+2026-12-13 03:00:50  ----- Scan finished -----
+2026-12-14 03:00:03  ----- Scan started -----
+2026-12-14 03:00:03  Scanning F:\books ...
+2026-12-14 03:00:06  Scanning D:\appdata\Calibre ...
+2026-12-14 03:00:49  Found 13294 ebook files (13294 unique)
+2026-12-14 03:00:49  books.json and meta.json written to C:\BookCatalog
